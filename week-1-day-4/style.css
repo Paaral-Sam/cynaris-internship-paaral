@@ -61,3 +61,20 @@ li button {
   background: #dc2626;
   flex-shrink: 0;
 }
+/*RESPONSIVE BREAKPOINTS
+Mobile: Default styles(320px onwards)
+Tablet: 48rem(768px)
+Desktop: 75rem(1200px)
+Reason:
+Tablet breakpoint increases spacing and heading size.
+Desktop breakpoint provides additional spacing and improves readability on larger screens.
+*/
+/*Tablet*/
+@media (min-width: 48rem) {
+  body {
+    padding: 3rem 2rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+}
