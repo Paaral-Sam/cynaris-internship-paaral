@@ -74,16 +74,10 @@ Desktop breakpoint provides additional spacing and improves readability on large
   body {
     padding: 3rem 2rem;
   }
-  h1 {
-    font-size: 2.2rem;
-  }
 }
 /*Desktop*/
 @media (min-width: 75rem) {
   body {
     padding: 4rem 2rem;
-  }
-  h1 {
-    font-size: 2.5rem;
   }
 }
