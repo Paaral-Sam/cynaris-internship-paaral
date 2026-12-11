@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Welcome to Git Workflow
+=======
+Welcome to Feature Branch
+>>>>>>> feature/conflict-test
