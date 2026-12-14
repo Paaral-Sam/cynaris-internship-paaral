@@ -1,0 +1,23 @@
+:root {
+  --bg-color: #f1f5f9;
+  --text-color: #1e293b;
+  --card-color: white;
+  --accent-color: #2563eb;
+}
+
+[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --text-color: #f8fafc;
+  --card-color: #1e293b;
+  --accent-color: #38bdf8;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.card {
+  background: var(--card-color);
+}

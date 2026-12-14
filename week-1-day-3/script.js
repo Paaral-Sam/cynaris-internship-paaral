@@ -1,3 +1,4 @@
+//TASK 1- convert es5 into es6+ javascript code
 /*const name = "Paaral";
 const age = 19;
 
@@ -7,6 +8,7 @@ const introduce = (name, age) => {
 
 console.log(introduce(name, age));*/
 
+//TASK 2- methods of array (filter,map,reduce)
 /*const students = [
   { name: "Arun", marks: 85 },
   { name: "Priya", marks: 92 },
@@ -31,6 +33,7 @@ const average = totalMarks / students.length;
 console.log("Total Marks:", totalMarks);
 console.log("Average Marks:", average);*/
 
+//TASK 3- object and array destructuring
 /*const student = {
   name: "Arun",
   age: 20,
@@ -51,8 +54,7 @@ console.log(second);
 console.log(third);
 console.log(fourth);*/
 
-// TASK 4 - Interactive Student Management
-
+//TASK 4- Interactive Student Management
 const input = document.getElementById("studentInput");
 const addBtn = document.getElementById("addBtn");
 const studentList = document.getElementById("studentList");
