@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Student Management API</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Student Management</h1>
+            <p>Laravel REST API + Sanctum Authentication</p>
+        </header>
+
+        <main>
+            <section id="authSection" class="card">
+                <h2>Account</h2>
+
+                <input type="text" id="name" placeholder="Full name" />
+
+                <input type="email" id="email" placeholder="Email address" />
+
+                <input type="password" id="password" placeholder="Password" />
+
+                <div class="actions">
+                    <button onclick="register()">Register</button>
+                    <button onclick="login()">Login</button>
+                </div>
+
+                <p id="authMessage"></p>
+            </section>
+
+            <section id="studentSection" class="card" hidden>
+                <div class="section-heading">
+                    <h2>Students</h2>
+                    <button onclick="logout()" class="danger">Logout</button>
+                </div>
+
+                <h3 id="formTitle">Add Student</h3>
+
+                <form id="studentForm">
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Student name"
+                        required
+                    />
+
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        placeholder="Student email"
+                        required
+                    />
+
+                    <input
+                        type="text"
+                        id="course"
+                        placeholder="Course"
+                        required
+                    />
+
+                    <input
+                        type="number"
+                        id="age"
+                        placeholder="Age"
+                        min="16"
+                        max="100"
+                        required
+                    />
+
+                    <div class="actions">
+                        <button type="submit" id="saveButton">
+                            Add Student
+                        </button>
+
+                        <button
+                            type="button"
+                            onclick="resetForm()"
+                            class="secondary"
+                        >
+                            Clear
+                        </button>
+                    </div>
+                </form>
+
+                <p id="studentMessage"></p>
+
+                <h3>Student Records</h3>
+
+                <div id="studentList"></div>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

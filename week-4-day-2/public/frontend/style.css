@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f8;
+    color: #25243a;
+    min-height: 100vh;
+}
+
+header {
+    background: #25243a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #c8c7d8;
+}
+
+main {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 18px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+h2,
+h3 {
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 13px;
+    border: 1px solid #d9d9e2;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #8175c9;
+    border-color: transparent;
+}
+
+button {
+    background: #7062b5;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.actions,
+.section-heading {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.section-heading {
+    justify-content: space-between;
+}
+
+.secondary {
+    background: #777;
+}
+
+.danger {
+    background: #dc5353;
+}
+
+#studentList {
+    display: grid;
+    gap: 12px;
+}
+
+.student {
+    padding: 16px;
+    border: 1px solid #e5e5ed;
+    border-radius: 8px;
+}
+
+.student h4 {
+    margin-bottom: 7px;
+}
+
+.student p {
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.student-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+#authMessage,
+#studentMessage {
+    margin-top: 12px;
+    color: #7062b5;
+    overflow-wrap: anywhere;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 500px) {
+    .card {
+        padding: 18px;
+    }
+
+    .student-actions button {
+        flex: 1;
+    }
+}
