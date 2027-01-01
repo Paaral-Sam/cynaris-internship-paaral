@@ -1,4 +1,3 @@
-
 FROM php:8.4-apache
 
 RUN apt-get update && apt-get install -y \
@@ -20,7 +19,13 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 RUN composer install --no-dev --optimize-autoloader --no-interaction
 
+# Create SQLite database if it does not exist
+RUN touch database/database.sqlite
+
 RUN chown -R www-data:www-data storage bootstrap/cache database \
     && chmod -R 775 storage bootstrap/cache database
 
 EXPOSE 80
+
+# Run migrations before starting Apache
+CMD ["sh", "-c", "php artisan migrate --force && apache2-foreground"]
